@@ -707,8 +707,8 @@ void analyse_PhotonJet(string input = "PHOTONHP",
         dphi = 2 * TMath::Pi() - dphi;
 
       // Back-to-back requirement
-      if (dphi < 2.0943951)
-        continue; // 2*pi/3 = 2.0943951
+      if (dphi < 2.7)
+        continue; // same cut as analyse_ZJet.cc in the Z+jet analysis
 
       // Calculate delta-R (reject jets close to photon)
       float deta = jteta[j] - (*phoEta)[leadPhotonIdx];

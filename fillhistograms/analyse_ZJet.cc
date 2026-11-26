@@ -699,8 +699,8 @@ void analyse_ZJet(string input = "ZSM0",
         dphi = 2 * TMath::Pi() - dphi;
 
       // Back-to-back requirement
-      if (dphi < 2.7488935)
-        continue; // 2*pi/3 = 2.0943951
+      if (dphi < 2.7)
+        continue; // same cut as analyse_PhotonJet.cc
 
       // Calculate delta-R (reject jets close to Muon)
       float deta = jteta[j] - (*recoEta)[leadMuonIdx];
